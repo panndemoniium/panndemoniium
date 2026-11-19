@@ -66,7 +66,7 @@ ${\textsf{\color{#9E8A86}GAD}}$
 <img src="https://img.shields.io/badge/Ი𐑼%20pronouns.cc-9E8A86?style=for-the-badge&labelColor=9E8A86&color=9E8A86">
 </a>
 
-<a href="https://www.sharespotapp.com/dyynamiight">
+<a href="https://www.sharespotapp.com/deerlybeloved">
 <img src="https://img.shields.io/badge/Ი𐑼%20sharespot-9E8A86?style=for-the-badge&labelColor=9E8A86&color=9E8A86">
 </a>
 
